@@ -1,0 +1,11 @@
+{
+  "studio": "Your studio",
+  "website": "example.com",
+  "facts": ["Grades [Fill in]", "Up to 40 students", "About one hour in the headsets"],
+  "accent": "#F2B134",
+  "cover_alt": "New Experience key art",
+  "tiles": [["40", "students at once, the whole gym"], ["1 hr", "in the headsets"]],
+  "pages": {
+    "teacher-guide.md": {"cover": "Everything you need for your class's New Experience field trip", "h1": "Your gym becomes New Experience."}
+  }
+}

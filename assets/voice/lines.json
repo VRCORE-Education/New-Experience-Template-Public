@@ -1,0 +1,14 @@
+[
+ {
+  "who": "leader",
+  "id": "starter_welcome",
+  "text": "Welcome, explorers. Every block on those tables belongs in the basket.",
+  "where": "scripts/game/starter_example.gd:119"
+ },
+ {
+  "who": "builder",
+  "id": "starter_how",
+  "text": "Grab a block, walk it over and drop it in!",
+  "where": "scripts/game/starter_example.gd:120"
+ }
+]

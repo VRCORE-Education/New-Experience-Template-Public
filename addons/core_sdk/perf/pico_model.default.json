@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "note": "Priors only (no headset samples yet). GPU means were set so Democracy in Athens's one reading (72 Hz, GPU 64-69% busy = about 8.9 ms, ~138k triangles, 4x MSAA, light foveation, scale 1.0, assumed 1920x1920 eyes) comes out right. Wide standard deviations: treat predictions as +-30% until real samples are fitted.",
+  "samples": 0,
+  "headsets": 0,
+  "gpu": {
+    "features": ["one", "draws", "kprims", "mpix"],
+    "mean": [1.0, 0.01, 0.006, 0.75],
+    "cov": [[1.0, 0, 0, 0], [0, 0.0001, 0, 0], [0, 0, 0.000036, 0], [0, 0, 0, 0.1225]],
+    "sigma": 1.0
+  },
+  "cpu": {
+    "features": ["one", "draws", "hobjects"],
+    "mean": [2.0, 0.02, 0.05],
+    "cov": [[1.0, 0, 0], [0, 0.000225, 0], [0, 0, 0.0025]],
+    "sigma": 0.6
+  },
+  "cpu_ratio": 2.5,
+  "cpu_ratio_sd": 0.8,
+  "headset_bench_ms": 0,
+  "draw_factor": 1.0,
+  "prim_factor": 1.0,
+  "settings": {"eye_w": 1920, "eye_h": 1920, "refresh": 90, "msaa": 4, "foveation": 1, "scale": 1.0}
+}

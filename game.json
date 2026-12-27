@@ -1,0 +1,309 @@
+{
+  "id": "new_experience",
+  "title": "New Experience",
+  "package": "com.example.newexperience",
+  "version": "0.1.0",
+  "theme": {
+    "sky": "#9cc7e6",
+    "accent": "#e9b44c"
+  },
+  "controls": {
+    "panel": "tiles",
+    "scenes": [
+      {
+        "id": "lobby",
+        "title": "Lobby"
+      },
+      {
+        "id": "play",
+        "title": "Free roam"
+      },
+      {
+        "id": "wrap",
+        "title": "Wrap-up"
+      }
+    ],
+    "activities": [
+      {
+        "id": "pause",
+        "title": "Pause everyone"
+      }
+    ],
+    "audio": [
+      {
+        "id": "chime",
+        "title": "Chime"
+      }
+    ],
+    "settings": [
+      {
+        "id": "narration",
+        "title": "Narration",
+        "everyone": true,
+        "top": true,
+        "choices": [
+          {
+            "id": "on",
+            "title": "On"
+          },
+          {
+            "id": "off",
+            "title": "Off (subtitles only)"
+          }
+        ]
+      },
+      {
+        "id": "play_area",
+        "title": "Play area",
+        "everyone": true,
+        "choices": [
+          {
+            "id": "large",
+            "title": "Whole gym (12 x 18 m, up to 40)"
+          },
+          {
+            "id": "medium",
+            "title": "Half gym (9 x 9 m, up to 16)"
+          },
+          {
+            "id": "small",
+            "title": "Classroom (6 x 6 m, up to 12)"
+          }
+        ]
+      },
+      {
+        "id": "teacher",
+        "title": "Teacher headset",
+        "picker": "headsets",
+        "choices": [
+          {
+            "id": "off",
+            "title": "Student"
+          },
+          {
+            "id": "on",
+            "title": "Teacher"
+          }
+        ]
+      },
+      {
+        "id": "graphics",
+        "title": "Graphics",
+        "choices": [
+          {
+            "id": "auto",
+            "title": "Each headset tunes itself"
+          },
+          {
+            "id": "low",
+            "title": "Low"
+          },
+          {
+            "id": "medium",
+            "title": "Medium"
+          },
+          {
+            "id": "high",
+            "title": "High"
+          }
+        ]
+      },
+      {
+        "id": "voice_volume",
+        "title": "Voice",
+        "style": "slider",
+        "choices": [
+          {
+            "id": "v100",
+            "title": "100%"
+          },
+          {
+            "id": "v0",
+            "title": "0%"
+          },
+          {
+            "id": "v5",
+            "title": "5%"
+          },
+          {
+            "id": "v10",
+            "title": "10%"
+          },
+          {
+            "id": "v15",
+            "title": "15%"
+          },
+          {
+            "id": "v20",
+            "title": "20%"
+          },
+          {
+            "id": "v25",
+            "title": "25%"
+          },
+          {
+            "id": "v30",
+            "title": "30%"
+          },
+          {
+            "id": "v35",
+            "title": "35%"
+          },
+          {
+            "id": "v40",
+            "title": "40%"
+          },
+          {
+            "id": "v45",
+            "title": "45%"
+          },
+          {
+            "id": "v50",
+            "title": "50%"
+          },
+          {
+            "id": "v55",
+            "title": "55%"
+          },
+          {
+            "id": "v60",
+            "title": "60%"
+          },
+          {
+            "id": "v65",
+            "title": "65%"
+          },
+          {
+            "id": "v70",
+            "title": "70%"
+          },
+          {
+            "id": "v75",
+            "title": "75%"
+          },
+          {
+            "id": "v80",
+            "title": "80%"
+          },
+          {
+            "id": "v85",
+            "title": "85%"
+          },
+          {
+            "id": "v90",
+            "title": "90%"
+          },
+          {
+            "id": "v95",
+            "title": "95%"
+          }
+        ]
+      },
+      {
+        "id": "game_volume",
+        "title": "Music & sound effects",
+        "style": "slider",
+        "choices": [
+          {
+            "id": "v100",
+            "title": "100%"
+          },
+          {
+            "id": "v0",
+            "title": "0%"
+          },
+          {
+            "id": "v5",
+            "title": "5%"
+          },
+          {
+            "id": "v10",
+            "title": "10%"
+          },
+          {
+            "id": "v15",
+            "title": "15%"
+          },
+          {
+            "id": "v20",
+            "title": "20%"
+          },
+          {
+            "id": "v25",
+            "title": "25%"
+          },
+          {
+            "id": "v30",
+            "title": "30%"
+          },
+          {
+            "id": "v35",
+            "title": "35%"
+          },
+          {
+            "id": "v40",
+            "title": "40%"
+          },
+          {
+            "id": "v45",
+            "title": "45%"
+          },
+          {
+            "id": "v50",
+            "title": "50%"
+          },
+          {
+            "id": "v55",
+            "title": "55%"
+          },
+          {
+            "id": "v60",
+            "title": "60%"
+          },
+          {
+            "id": "v65",
+            "title": "65%"
+          },
+          {
+            "id": "v70",
+            "title": "70%"
+          },
+          {
+            "id": "v75",
+            "title": "75%"
+          },
+          {
+            "id": "v80",
+            "title": "80%"
+          },
+          {
+            "id": "v85",
+            "title": "85%"
+          },
+          {
+            "id": "v90",
+            "title": "90%"
+          },
+          {
+            "id": "v95",
+            "title": "95%"
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "save_screenshots",
+        "title": "Save pictures",
+        "everyone": true
+      },
+      {
+        "id": "send_blocks_home",
+        "title": "Send the blocks home",
+        "scenes": [
+          "play"
+        ]
+      }
+    ]
+  }
+}

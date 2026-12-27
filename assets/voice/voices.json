@@ -1,0 +1,28 @@
+{
+ "_note": "Who speaks with which ElevenLabs voice, for tools/make_voices.py. Put the id of a voice from your own ElevenLabs account in voice_id. A game adds its own speakers to cast with the key it uses in Guides.say or Voice.say; a voice_id of null means not cast yet, and those lines aren't recorded. A line id in hold (id: why) isn't recorded until it is taken out; its subtitle still shows.",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "style": 0.15,
+  "use_speaker_boost": true
+ },
+ "cast": {
+  "leader": {
+   "name": "The Leader",
+   "desc": "The leader of the guide trio: calm, natural and confident, short plain sentences",
+   "voice_id": null
+  },
+  "scientist": {
+   "name": "The Scientist",
+   "desc": "The explainer: warm, curious and precise, excited by ideas",
+   "voice_id": null
+  },
+  "builder": {
+   "name": "The Builder",
+   "desc": "The hands-on builder: quick, upbeat and playful",
+   "voice_id": null
+  }
+ },
+ "hold": {}
+}

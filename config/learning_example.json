@@ -1,0 +1,23 @@
+{
+	"concepts": [
+		{"id": "shapes", "title": "Matching a shape to its space", "ask": "How did you know which spot each toy belonged in?"},
+		{"id": "animal_parts", "title": "Animal parts have jobs", "ask": "Pick an animal you know. Which part helps it most, and what does that part do?"},
+		{"id": "car_parts", "title": "How a car moves", "ask": "What has to happen between the battery and the wheels before a car moves?"}
+	],
+	"items": {
+		"meadow_ball": {"title": "the ball", "concepts": ["shapes"]},
+		"meadow_block": {"title": "the block", "concepts": ["shapes"]},
+		"meadow_job_fly": {"title": "the part that flies", "concepts": ["animal_parts"]},
+		"meadow_job_cover": {"title": "the part that protects", "concepts": ["animal_parts"]},
+		"toys_job_eat": {"title": "the part that picks up food", "concepts": ["animal_parts"]},
+		"toys_job_steer": {"title": "the part that steers", "concepts": ["animal_parts"]},
+		"toys_battery": {"title": "what gives it power", "concepts": ["car_parts"]},
+		"toys_wheel": {"title": "what makes it roll", "concepts": ["car_parts"]}
+	},
+	"areas": [
+		{"id": "meadow", "title": "The Meadow", "group": true},
+		{"id": "tunnel", "title": "The Tunnel"},
+		{"id": "toys", "title": "The Toy Table", "optional": true}
+	],
+	"talk": ["Who helped you, and what did they show you?"]
+}

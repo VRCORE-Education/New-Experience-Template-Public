@@ -1,0 +1,87 @@
+; Engine configuration file.
+; New Experience. Godot 4.7.2, Compatibility renderer, OpenXR.
+; Shared settings: read CLAUDE.md before changing the autoload list or the rendering block.
+config_version=5
+
+[application]
+
+config/name="New Experience"
+config/description="New Experience: a free-roam multiplayer VR experience for up to 40 students walking one 12 x 18 m gym."
+run/main_scene="res://scenes/boot.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+run/max_fps=0
+config/version="0.1.0"
+
+[autoload]
+
+SessionLog="*res://scripts/foundation/session_log.gd"
+Config="*res://scripts/foundation/config.gd"
+Analytics="*res://scripts/foundation/analytics.gd"
+Net="*res://scripts/foundation/net.gd"
+Core="*res://addons/core_sdk/core.gd"
+StudentData="*res://addons/student_analytics/student_data.gd"
+
+[editor]
+
+; Godot 4.7.2 sometimes hangs the first time it imports several fonts at once
+import/use_multiple_threads=false
+
+[audio]
+
+driver/enable_input.android=true
+driver/mix_rate=48000
+driver/output_latency=30
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/vsync/vsync_mode=1
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/student_analytics/plugin.cfg")
+
+[gui]
+
+theme/custom_font="res://assets/fonts/Outfit-Medium.ttf"
+
+[importer_defaults]
+
+font_data_dynamic={
+"generate_mipmaps": true
+}
+scene={
+"meshes/create_shadow_meshes": false
+}
+texture={
+"compress/mode": 2,
+"mipmaps/generate": true,
+"process/size_limit": 1024
+}
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_3d=2
+environment/defaults/default_clear_color=Color(0.55, 0.68, 0.82, 1)
+textures/default_filters/anisotropic_filtering_level=0
+lights_and_shadows/directional_shadow/size=256
+shading/overrides/force_vertex_shading=true
+
+[xr]
+
+openxr/enabled=false
+openxr/enabled.android=true
+openxr/default_action_map="res://openxr_action_map.tres"
+openxr/reference_space=1
+openxr/foveation_level=3
+openxr/foveation_dynamic=true
+shaders/enabled=true

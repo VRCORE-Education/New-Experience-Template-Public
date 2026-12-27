@@ -1,0 +1,107 @@
+[gd_resource type="AudioBusLayout" format=3]
+
+[sub_resource type="AudioEffectHighPassFilter" id="AudioEffectHighPassFilter_j3pel"]
+resource_name = "SubCut"
+cutoff_hz = 90.0
+
+[sub_resource type="AudioEffectHardLimiter" id="AudioEffectHardLimiter_g28q7"]
+resource_name = "Limiter"
+ceiling_db = -3.0
+
+[sub_resource type="AudioEffectCompressor" id="AudioEffectCompressor_n8wo2"]
+resource_name = "DuckUnderVoice"
+threshold = -24.0
+ratio = 3.0
+attack_us = 25000.0
+release_ms = 450.0
+sidechain = &"Voice"
+
+[sub_resource type="AudioEffectCompressor" id="AudioEffectCompressor_5t1r3"]
+resource_name = "DuckUnderVoice"
+threshold = -24.0
+ratio = 1.6
+attack_us = 40000.0
+release_ms = 700.0
+sidechain = &"Voice"
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_cenje"]
+resource_name = "Room"
+predelay_msec = 20.0
+predelay_feedback = 0.2
+room_size = 0.5
+spread = 0.8
+hipass = 0.15
+wet = 0.1
+
+[sub_resource type="AudioEffectCompressor" id="AudioEffectCompressor_sfxduck"]
+resource_name = "DuckUnderVoice"
+threshold = -22.0
+ratio = 1.5
+attack_us = 30000.0
+release_ms = 500.0
+sidechain = &"Voice"
+
+[sub_resource type="AudioEffectHighPassFilter" id="AudioEffectHighPassFilter_dqt2m"]
+resource_name = "LowCut"
+cutoff_hz = 100.0
+
+[sub_resource type="AudioEffectCompressor" id="AudioEffectCompressor_7kkex"]
+resource_name = "Speech"
+threshold = -20.0
+ratio = 2.0
+gain = 5.0
+attack_us = 10000.0
+release_ms = 150.0
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_k2ilm"]
+resource_name = "VoiceRoom"
+predelay_msec = 12.0
+predelay_feedback = 0.2
+room_size = 0.5
+spread = 0.8
+hipass = 0.15
+wet = 0.05
+
+[resource]
+bus/0/effect/0/effect = SubResource("AudioEffectHighPassFilter_j3pel")
+bus/0/effect/0/enabled = true
+bus/0/effect/1/effect = SubResource("AudioEffectHardLimiter_g28q7")
+bus/0/effect/1/enabled = true
+bus/1/name = &"Music"
+bus/1/solo = false
+bus/1/mute = false
+bus/1/bypass_fx = false
+bus/1/volume_db = 0.0
+bus/1/send = &"Master"
+bus/1/effect/0/effect = SubResource("AudioEffectCompressor_n8wo2")
+bus/1/effect/0/enabled = true
+bus/2/name = &"Ambience"
+bus/2/solo = false
+bus/2/mute = false
+bus/2/bypass_fx = false
+bus/2/volume_db = 0.0
+bus/2/send = &"Master"
+bus/2/effect/0/effect = SubResource("AudioEffectCompressor_5t1r3")
+bus/2/effect/0/enabled = true
+bus/3/name = &"Sfx"
+bus/3/solo = false
+bus/3/mute = false
+bus/3/bypass_fx = false
+bus/3/volume_db = 0.0
+bus/3/send = &"Master"
+bus/3/effect/0/effect = SubResource("AudioEffectReverb_cenje")
+bus/3/effect/0/enabled = true
+bus/3/effect/1/effect = SubResource("AudioEffectCompressor_sfxduck")
+bus/3/effect/1/enabled = true
+bus/4/name = &"Voice"
+bus/4/solo = false
+bus/4/mute = false
+bus/4/bypass_fx = false
+bus/4/volume_db = 0.0
+bus/4/send = &"Master"
+bus/4/effect/0/effect = SubResource("AudioEffectHighPassFilter_dqt2m")
+bus/4/effect/0/enabled = true
+bus/4/effect/1/effect = SubResource("AudioEffectCompressor_7kkex")
+bus/4/effect/1/enabled = true
+bus/4/effect/2/effect = SubResource("AudioEffectReverb_k2ilm")
+bus/4/effect/2/enabled = true

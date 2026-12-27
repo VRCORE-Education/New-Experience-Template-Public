@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- New Experience: a placeholder icon of three stacked beams. Made by hand for this repo, no licence needed. -->
+  <rect width="256" height="256" rx="44" fill="#141a24"/>
+  <rect x="48" y="164" width="160" height="28" rx="6" fill="#f2b45a"/>
+  <rect x="68" y="118" width="120" height="28" rx="6" fill="#5fd0e0"/>
+  <rect x="88" y="72" width="80" height="28" rx="6" fill="#f2b45a"/>
+</svg>

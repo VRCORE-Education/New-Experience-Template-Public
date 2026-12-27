@@ -1,0 +1,4 @@
+{
+ "_note": "The game's sound effects for tools/make_sfx.py: name -> prompt, seconds (up to 22) and loop. Nothing is made without --yes and the owner's go-ahead (ElevenLabs is paid).",
+ "_example": {"prompt": "a soft wooden bell, one gentle ring", "seconds": 1.5}
+}

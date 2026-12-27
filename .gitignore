@@ -1,0 +1,27 @@
+.godot/
+build/
+/android/
+*.tmp
+/export_credentials.cfg
+.DS_Store
+__pycache__/
+# OpenXR vendor binaries we don't ship (only Pico and Khronos arm64 are committed; Khronos is the loader for
+# HTC Vive Focus 3 and Focus Vision)
+addons/godotopenxrvendors/.bin/android/*/godotopenxr-androidxr-*.aar
+addons/godotopenxrvendors/.bin/android/*/godotopenxr-lynx-*.aar
+addons/godotopenxrvendors/.bin/android/*/godotopenxr-magicleap-*.aar
+addons/godotopenxrvendors/.bin/android/*/openxr-validation-layers-*.aar
+addons/godotopenxrvendors/.bin/android/template_*/x86_64/
+# Local headset test runs: screenshots and logs, not committed
+headset-runs/
+# Downloaded asset packs, before and after unpacking
+*.zip
+# A licensed Synty pack, if the game uses one (unpacked from its zip into assets/Synty/). Only the pieces
+# the game uses go in Git: tools/synty_used.gd finds them and adds them past this line with git add -f.
+assets/Synty/
+# Mixamo animations: they may be used inside a game but not handed out as files, so a public repository leaves them out
+assets/mixamo/
+# The build stamp tools/stamp-build.sh writes just before every export (BuildInfo reads it on a headset)
+/config/build.json
+# Frame rate samples copied off headsets (tools/headset/pull-perf.sh)
+perf-samples/
