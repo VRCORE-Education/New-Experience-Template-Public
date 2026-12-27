@@ -57,7 +57,7 @@ edge, things lying past it go home, simulated students stay in it, the guides st
 
 A class starts on `Game.PLAY_AREA`, which is also the setting's first choice in `game.json` (a test checks they agree;
 `tools/new_game.py --floor small` sets both). On a laptop, `--play-area=small` tries another. The numbers of students in the
-choices (`PlayArea.STUDENTS`) are about what each size suits; the laptop's panel says when a class is over it.
+choices (`PlayArea.STUDENTS`) are the most each size suits: 40, 12 and 8; the laptop's panel says when a class is over it.
 
 A game fits its own spots to it: `PlayArea.size()`, `PlayArea.inside(p)`, `PlayArea.clamp_to(p)`, and
 `PlayArea.listeners` to hear a change. Anything a student must reach should sit inside the Classroom size, or move

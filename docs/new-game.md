@@ -15,7 +15,7 @@ developer or by Claude Code ([CLAUDE.md](../CLAUDE.md) has the rules it follows)
 - [ ] Who the three guides are in this world, if it has them ([guide-trio.md](guide-trio.md)).
 - [ ] Does the whole class move from scene to scene together, or does each student go at their own pace through
       hallways? For their own pace, use the Journey kit ([journey.md](journey.md)); steps 6 and 7 get much shorter.
-- [ ] The floor a class starts on: the whole gym (12 x 18 m, up to 40 students), 9 x 9 m (about 16) or 6 x 6 m (about 12). For
+- [ ] The floor a class starts on: the whole gym (12 x 18 m, up to 40 students), 9 x 9 m (up to 12) or 6 x 6 m (up to 8). For
       a real room, get its Pico map before designing anything ([best-practices.md](best-practices.md#start-from-the-real-room)).
       For several sizes, open ground moves with `PlayArea` (`StarterExample.LAYOUTS` shows how) and rooms with `FloorPlan`.
       The Journey kit needs the whole gym.

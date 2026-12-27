@@ -20,9 +20,9 @@ extends RefCounted
 
 const SIZES := {"large": Vector2(12.0, 18.0), "medium": Vector2(9.0, 9.0), "small": Vector2(6.0, 6.0)}
 const DEFAULT := "large"
-## About how many students each size suits. In the open gym that is
-## 5.4 square metres each; tighter than about 3, and children bump into each other whatever the game warns them of.
-const STUDENTS := {"large": 40, "medium": 16, "small": 12}
+## The most students each size suits: about 5.4 square metres each in the open gym, 6.75 on 9 x 9 m and 4.5 on 6 x 6 m.
+## Tighter than about 3, and children bump into each other whatever the game warns them of.
+const STUDENTS := {"large": 40, "medium": 12, "small": 8}
 
 ## The area this machine plays in now.
 static var current := DEFAULT

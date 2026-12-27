@@ -57,7 +57,7 @@ Describe the mood, colours, music, voices and languages.
 > Answer:
 
 **9. How much floor, and how many people?**
-People really walk. The template fits 6 x 6 m (20 x 20 ft), 9 x 9 m (30 x 30 ft) or 12 x 18 m (40 x 60 ft).
+People really walk. The template fits 6 x 6 m (20 x 20 ft), 9 x 9 m (30 x 30 ft) or 12 x 18 m (40 x 60 ft), for up to 8, 12 or 40 people.
 *Sample: 6 x 6 m, with 4–8 children in pairs.*
 
 > Answer:

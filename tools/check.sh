@@ -25,7 +25,7 @@ done
 # The whole game for a few seconds, as a laptop with simulated students: every script loads and runs.
 run game_local -- --role=local --bots=12 --space=room --quit-after=8
 # And on the smallest floor, a 6 x 6 m room.
-run game_small -- --role=local --bots=12 --play-area=small --quit-after=8
+run game_small -- --role=local --bots=8 --play-area=small --quit-after=8
 # A simulated student under Core Launcher, offline: the Sim, the group log loop and the bot run.
 [ -f scenes/bot.tscn ] && run bot_offline res://scenes/bot.tscn -- --quit-after=5
 # The Journey kit (docs/journey.md): the game's own, or its small example, as a whole class on a laptop and as a simulated
